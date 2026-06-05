@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: Georgia, "Playfair Display", serif;
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+  
+  --color-brand-navy: #0F2344;
+  --color-brand-royal: #1D4ED8;
+  --color-brand-gold: #D4AF37;
+  --color-brand-gold-light: #F5F2ED;
+  --color-brand-charcoal: #0F2344;
+  --color-brand-cream: #FDFCF8;
+}
+
+/* Force Geometric Balance crisp boxes (except circles/avatars/status indicators) */
+.rounded, .rounded-sm, .rounded-md, .rounded-lg, .rounded-xl, .rounded-2xl, .rounded-3xl {
+  border-radius: 0px !important;
+}
+
+/* Custom interactive scrollbar with sharp styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F5F2ED;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 0;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0F2344;
+}
+
+html, body, #root {
+  min-height: 100vh;
+  background-color: #FDFCF8;
+  color: #0F2344;
+  font-family: var(--font-sans);
+}
+
+/* Global Georgia/Serif heading utility */
+.font-heading {
+  font-family: var(--font-serif);
+}
+.font-body {
+  font-family: var(--font-sans);
+}
+
